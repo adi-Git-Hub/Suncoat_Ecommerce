@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /root/Aditya/Suncoat_Ecommerce/public/images /root/Aditya/Suncoat_Ecommerce/src/app /root/Aditya/Suncoat_Ecommerce/src/components)",
+      "Bash(cp '/root/Aditya/Suncoat_Ecommerce/Suncoat \\(__TRACKED_VAR__\\).png' /root/Aditya/Suncoat_Ecommerce/public/images/suncoat-__TRACKED_VAR__.png)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000)"
+    ]
+  }
+}
